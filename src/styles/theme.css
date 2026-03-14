@@ -1,0 +1,215 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  
+  /* StudAI Color Palette */
+  --studai-blue-1: #3860BE;
+  --studai-blue-2: #032D60;
+  --studai-blue-3: #215CA0;
+  --studai-blue-4: #0B5CAB;
+  --studai-blue-5: #0176D3;
+  --studai-blue-6: #0D9DDA;
+  --studai-green: #32AE88;
+  --studai-white: #F9FFFA;
+  --studai-black: #000000;
+  --studai-gray-1: #181818;
+  --studai-gray-2: #555555;
+  --studai-gray-3: #565656;
+  --studai-gray-4: #BBBBBB;
+  --studai-gray-5: #D1D1D1;
+  --studai-gray-6: #F4F4F4;
+  --studai-gray-7: #D8D8D8;
+  --studai-gray-8: #F3F3F3;
+  --studai-white-pure: #FFFFFF;
+  
+  /* Mapped to Tailwind tokens */
+  --background: #F3F3F3;
+  --foreground: #181818;
+  --card: #FFFFFF;
+  --card-foreground: #181818;
+  --popover: #FFFFFF;
+  --popover-foreground: #181818;
+  --primary: #0176D3;
+  --primary-foreground: #FFFFFF;
+  --secondary: #32AE88;
+  --secondary-foreground: #FFFFFF;
+  --muted: #F4F4F4;
+  --muted-foreground: #555555;
+  --accent: #0D9DDA;
+  --accent-foreground: #FFFFFF;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: #D8D8D8;
+  --input: transparent;
+  --input-background: #FFFFFF;
+  --switch-background: #BBBBBB;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #0176D3;
+  --chart-1: #0176D3;
+  --chart-2: #32AE88;
+  --chart-3: #0D9DDA;
+  --chart-4: #3860BE;
+  --chart-5: #215CA0;
+  --radius: 0.5rem;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #181818;
+  --sidebar-primary: #0176D3;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F4F4F4;
+  --sidebar-accent-foreground: #181818;
+  --sidebar-border: #D8D8D8;
+  --sidebar-ring: #0176D3;
+}
+
+.dark {
+  --background: #181818;
+  --foreground: #F3F3F3;
+  --card: #000000;
+  --card-foreground: #F3F3F3;
+  --popover: #000000;
+  --popover-foreground: #F3F3F3;
+  --primary: #0176D3;
+  --primary-foreground: #FFFFFF;
+  --secondary: #32AE88;
+  --secondary-foreground: #FFFFFF;
+  --muted: #555555;
+  --muted-foreground: #BBBBBB;
+  --accent: #0D9DDA;
+  --accent-foreground: #FFFFFF;
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: #555555;
+  --input: #555555;
+  --ring: #0176D3;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: #0176D3;
+  --chart-2: #32AE88;
+  --chart-3: #0D9DDA;
+  --chart-4: #3860BE;
+  --chart-5: #215CA0;
+  --sidebar: #000000;
+  --sidebar-foreground: #F3F3F3;
+  --sidebar-primary: #0176D3;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #555555;
+  --sidebar-foreground: #F3F3F3;
+  --sidebar-border: #555555;
+  --sidebar-ring: #0176D3;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* StudAI custom colors */
+  --color-studai-blue-1: var(--studai-blue-1);
+  --color-studai-blue-2: var(--studai-blue-2);
+  --color-studai-blue-3: var(--studai-blue-3);
+  --color-studai-blue-4: var(--studai-blue-4);
+  --color-studai-blue-5: var(--studai-blue-5);
+  --color-studai-blue-6: var(--studai-blue-6);
+  --color-studai-green: var(--studai-green);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: Poppins, system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+      "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
